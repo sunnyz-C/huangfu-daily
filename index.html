@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="loading">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -115,17 +115,19 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:17px/
 }
 @media print{@page{size:A3 landscape;margin:10mm}body{background:none}.sheet{box-shadow:none;margin:0;max-width:none}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.loading .sheet{visibility:hidden}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main class="sheet">
 
-<div class="topline"><span><b>第一版</b>　頭版新聞</span><span>清光緒年間・宜蘭</span><span>黃府大戲</span></div>
+<div class="topline"><span><b data-k="頭-01">第一版</b>　<span data-k="頭-02">頭版新聞</span></span><span data-k="頭-03">清光緒年間・宜蘭</span><span data-k="頭-04">黃府大戲</span></div>
 
 <!-- 頭版 -->
 <div class="row v" data-min="620" data-max="640">
   <header class="mast">
-    <h1>黃府日報</h1>
+    <h1 data-k="頭-05">黃府日報</h1>
     <div class="mside">
     <svg class="seal" viewBox="0 0 100 100" role="img" aria-label="黃府朱印">
       <rect x="5" y="5" width="90" height="90" fill="#fff8ec"/>
@@ -133,199 +135,199 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:17px/
       <text x="50" y="47" text-anchor="middle" font-size="34" font-weight="900" fill="var(--red)" font-family="Noto Serif TC,serif">黃</text>
       <text x="50" y="80" text-anchor="middle" font-size="34" font-weight="900" fill="var(--red)" font-family="Noto Serif TC,serif">府</text>
     </svg>
-    <div class="meta">清光緒年間・魯班街</div>
+    <div class="meta" data-k="頭-06">清光緒年間・魯班街</div>
     </div>
   </header>
-  <h2 class="head">舉人私印失落<br><em>黃府大戲</em>開演在即</h2>
-  <p class="kicker">本報特訊</p>
-  <p class="deck">「黃舉人私印」與「鎮班秘笈」竟在熱鬧的傳藝街市中雙雙遺失</p>
-  <div class="lead">
+  <h2 class="head"><span data-k="頭-07">舉人私印失落</span><br><em data-k="頭-08">黃府大戲</em><span data-k="頭-09">開演在即</span></h2>
+  <p class="kicker" data-k="頭-10">本報特訊</p>
+  <p class="deck" data-k="頭-11">「黃舉人私印」與「鎮班秘笈」竟在熱鬧的傳藝街市中雙雙遺失</p>
+  <div class="lead" data-body="頭-12">
     <p>清光緒年間，開蘭首位舉人黃纘緒的三合院宅第落成，適逢文昌祠重修完竣。酷愛戲曲的黃舉人為慶雙喜臨門，於文昌祠廟埕搭起大戲台，廣邀各路戲班會演祝賀。</p>
     <p>豈料開演前夕，黃舉人珍藏的「黃舉人私印」與壓軸戲班的「鎮班秘笈」，竟在熱鬧的傳藝街市中雙雙遺失！原來兩者已被鎖進「五行鎖靈箱」，唯有解開散落園區五大勝景的「金、木、水、火、土」密碼，方能開箱。</p>
     <p>各路戲班聞訊而至，五行尋寶大戰，就此開鑼！</p>
   </div>
   <div class="fig fixed top-fig">
-    <figure><img src="img/o_lubanjie.jpg" alt="魯班街建築"><figcaption>▲<b>魯班街</b></figcaption></figure>
+    <figure><img src="img/o_lubanjie.jpg" alt="魯班街建築" data-k="頭-13"><figcaption>▲<b data-k="頭-14">魯班街</b><span data-k="頭-15" data-pre="　"></span></figcaption></figure>
     <section class="notice" aria-label="黃舉人令">
-      <h2>黃舉人特此下令</h2>
-      <p>「凡通過五行試煉、破解密碼，取回私印與秘笈者，即擔任本場大戲壓軸主演，並獲黃府重賞！」</p>
+      <h2 data-k="頭-16">黃舉人特此下令</h2>
+      <p data-k="頭-17">「凡通過五行試煉、破解密碼，取回私印與秘笈者，即擔任本場大戲壓軸主演，並獲黃府重賞！」</p>
     </section>
   </div>
 </div>
 
 <!-- 一、園區巡禮 -->
-<div class="band blue"><span class="no">壹</span><h2>園區巡禮</h2></div>
+<div class="band blue"><span class="no">壹</span><h2 data-k="壹-01">園區巡禮</h2></div>
 <div class="row v" data-min="840" data-max="900">
-  <p class="sub blue">傳藝三街</p>
-  <article class="item">
-    <h3>各地街屋聚一街<small>文昌街</small></h3>
+  <p class="sub blue" data-k="壹-02">傳藝三街</p>
+  <article class="item" data-body="壹-05">
+    <h3><span data-k="壹-03">各地街屋聚一街</span><small data-k="壹-04">文昌街</small></h3>
     <p>街景依據臺灣新竹湖口、三峽、鹿港、臺北大稻埕等各地街屋特色設計而成，透過市集、街景及傳統店家等元素，呈現傳統聚落食衣住行的生活環境。街道立面仿女兒牆與山牆的樣式，帶出日治西洋建築風格，立面裝飾則為交趾陶朱義成老師所製。</p>
     <p>文昌街也呈現傳統街屋建築頭尾不見的特色，這樣的建築方式除了符合漢人風水藏風聚氣觀念、防火消防功能外，也具備防盜功能。</p>
   </article>
-  <article class="item tint">
-    <h3>小九份<small>臨水街</small></h3>
+  <article class="item tint" data-body="壹-08">
+    <h3><span data-k="壹-06">小九份</span><small data-k="壹-07">臨水街</small></h3>
     <p>位於園區中央西南側，緊鄰月河畔。與一旁的文昌街有著高低落差，仿照九份、淡水等老街的建築群，利用落差地勢與巷弄內的階梯，搭配建築群交錯，呈現不同的老街建築趣味。</p>
     <p>站立在內河道「月河」上的拱橋，放眼望去臨水街街貌，河岸和高低錯落的街屋，波光瀲灩、拱橋流水，帶出閩南河岸風光的氛圍。河畔的月河廣場為園區表演空間之一，周圍栽種數棵落羽松，春天嫩綠、夏天深綠、秋天枯黃，到了冬天僅留枯幹佇立。</p>
   </article>
-  <article class="item wiki">
-    <h3>傳藝小百科<small>廟裡的守護神</small></h3>
+  <article class="item wiki" data-body="壹-11">
+    <h3><span data-k="壹-09">傳藝小百科</span><small data-k="壹-10">廟裡的守護神</small></h3>
     <p>廟裡供桌底下，常有一尊不太起眼的神明。牠鎮守廟宇、保佑孩童，香客經過總不忘彎腰拜一拜。</p>
   </article>
   <div class="fig">
-    <figure><img src="img/o_wenchangjie.jpg" alt="文昌街街景"><figcaption>▲<b>文昌街</b></figcaption></figure>
-    <figure><img src="img/s_jiufen.jpg" alt="掛滿紅燈籠的階梯巷弄"><figcaption>▲<b>小九份</b>　紅燈籠階梯</figcaption></figure>
-    <figure><img src="img/o_jiufen.jpg" alt="月河拱橋與臨水街"><figcaption>▲<b>小九份</b>　月河拱橋</figcaption></figure>
+    <figure><img src="img/o_wenchangjie.jpg" alt="文昌街街景" data-k="壹-12"><figcaption>▲<b data-k="壹-13">文昌街</b><span data-k="壹-14" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/s_jiufen.jpg" alt="掛滿紅燈籠的階梯巷弄" data-k="壹-15"><figcaption>▲<b data-k="壹-16">小九份</b><span data-k="壹-17" data-pre="　">　紅燈籠階梯</span></figcaption></figure>
+    <figure><img src="img/o_jiufen.jpg" alt="月河拱橋與臨水街" data-k="壹-18"><figcaption>▲<b data-k="壹-19">小九份</b><span data-k="壹-20" data-pre="　">　月河拱橋</span></figcaption></figure>
   </div>
 </div>
 <div class="row v" data-min="760" data-max="780">
-  <p class="sub blue">傳藝三建築</p>
+  <p class="sub blue" data-k="壹-21">傳藝三建築</p>
   <div class="fig">
-    <figure><img src="img/o_guangxiao.jpg" alt="廣孝堂"><figcaption>▲<b>廣孝堂</b></figcaption></figure>
-    <figure><img src="img/o_wenchang.jpg" alt="傳藝文昌祠"><figcaption>▲<b>文昌祠</b></figcaption></figure>
-    <figure><img src="img/o_huang.jpg" alt="黃舉人宅"><figcaption>▲<b>黃舉人宅</b></figcaption></figure>
+    <figure><img src="img/o_guangxiao.jpg" alt="廣孝堂" data-k="壹-22"><figcaption>▲<b data-k="壹-23">廣孝堂</b><span data-k="壹-24" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/o_wenchang.jpg" alt="傳藝文昌祠" data-k="壹-25"><figcaption>▲<b data-k="壹-26">文昌祠</b><span data-k="壹-27" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/o_huang.jpg" alt="黃舉人宅" data-k="壹-28"><figcaption>▲<b data-k="壹-29">黃舉人宅</b><span data-k="壹-30" data-pre="　"></span></figcaption></figure>
   </div>
-  <article class="item">
-    <h3>原為鄭氏家廟<small>廣孝堂</small></h3>
+  <article class="item" data-body="壹-33">
+    <h3><span data-k="壹-31">原為鄭氏家廟</span><small data-k="壹-32">廣孝堂</small></h3>
     <p>創建於日治時期大正十年至十四年間（西元一九二一至一九二五年），由臺灣各地鄭氏同姓宗親捐助資金所建。創建時原名「廣孝會」，落成後即以組織為名，始稱「廣孝堂」。</p>
   </article>
-  <article class="item tint">
-    <h3>戲曲祖師與工藝祖師<small>文昌祠</small></h3>
+  <article class="item tint" data-body="壹-36">
+    <h3><span data-k="壹-34">戲曲祖師與工藝祖師</span><small data-k="壹-35">文昌祠</small></h3>
     <p>正殿供奉的主神為文昌帝君、五聖文昌，文昌帝君為讀書人的守護神。左右陪祀戲曲祖師：西秦王爺、田都元帥、孟府郎君；工藝祖師：魯班先師、爐公先師、荷葉先師，期望臺灣傳統藝術的技藝能夠傳承及發揚。</p>
   </article>
-  <article class="item">
-    <h3>宜蘭第一位舉人的故居<small>黃舉人宅</small></h3>
+  <article class="item" data-body="壹-39">
+    <h3><span data-k="壹-37">宜蘭第一位舉人的故居</span><small data-k="壹-38">黃舉人宅</small></h3>
     <p>為宜蘭第一位舉人黃纘緒故居，建造於清光緒三年（一八七七）。原座落於宜蘭市區友愛百貨公司前，民國八十五年拆卸保存，於民國九十年六月在國立傳統藝術中心內復建。師傅先將拆下的一磚、一瓦、一木做好編號，再按照傳統工法重新組建，是宜蘭縣內唯一留存的舉人宅。</p>
   </article>
 </div>
 <div class="row v" data-min="840" data-max="880">
-  <p class="sub blue">傳藝三館</p>
-  <article class="item">
-    <h3>傳習實踐與展示場域<small>曲藝館</small></h3>
+  <p class="sub blue" data-k="壹-40">傳藝三館</p>
+  <article class="item" data-body="壹-43">
+    <h3><span data-k="壹-41">傳習實踐與展示場域</span><small data-k="壹-42">曲藝館</small></h3>
     <p>曲藝館提供傳習實踐與展示場域，常設傳統戲曲表演供觀賞，守護著臺灣傳統戲曲藝術，彰顯民間文化之美，是延續傳統藝術的活水，也保障重要傳統表演藝術傳習者之生命力。</p>
   </article>
-  <article class="item tint">
-    <h3>典藏傳統藝術文物<small>展示館</small></h3>
+  <article class="item tint" data-body="壹-46">
+    <h3><span data-k="壹-44">典藏傳統藝術文物</span><small data-k="壹-45">展示館</small></h3>
     <p>為園區內典藏傳統藝術文物、作常設性展出，並舉辦主題特展與研究成果展的場所。透過靜態的視覺體現，傳遞傳統工藝本質的內涵底蘊，勾勒匠師們頂真堅持的職人精神。</p>
   </article>
-  <article class="item">
-    <h3>指標性的室內展演空間<small>蔣渭水演藝廳</small></h3>
+  <article class="item" data-body="壹-49">
+    <h3><span data-k="壹-47">指標性的室內展演空間</span><small data-k="壹-48">蔣渭水演藝廳</small></h3>
     <p>位於園區中央，屬於傳統戲曲展演區的一部分，整體空間可容納四百餘位觀眾，是園區內最具規模與指標性的室內展演空間，充分發揮劇場功能，呈現園區內最具能量的表演節目。這裡也積極打造成國際與臺灣傳統表演藝術界重要的交流平台，不定期邀請一流團隊獻藝。</p>
   </article>
   <div class="fig">
-    <figure><img src="img/o_quyi.jpg" alt="曲藝館"><figcaption>▲<b>曲藝館</b></figcaption></figure>
-    <figure><img src="img/o_zhanshi.jpg" alt="展示館"><figcaption>▲<b>展示館</b></figcaption></figure>
-    <figure><img src="img/o_jiang.jpg" alt="蔣渭水演藝廳的偶戲演出"><figcaption>▲<b>蔣渭水演藝廳</b>　偶戲演出</figcaption></figure>
+    <figure><img src="img/o_quyi.jpg" alt="曲藝館" data-k="壹-50"><figcaption>▲<b data-k="壹-51">曲藝館</b><span data-k="壹-52" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/o_zhanshi.jpg" alt="展示館" data-k="壹-53"><figcaption>▲<b data-k="壹-54">展示館</b><span data-k="壹-55" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/o_jiang.jpg" alt="蔣渭水演藝廳的偶戲演出" data-k="壹-56"><figcaption>▲<b data-k="壹-57">蔣渭水演藝廳</b><span data-k="壹-58" data-pre="　">　偶戲演出</span></figcaption></figure>
   </div>
 </div>
 
 <!-- 二、展演活動 -->
-<div class="band"><span class="no">貳</span><h2>展演活動</h2></div>
+<div class="band"><span class="no">貳</span><h2 data-k="貳-01">展演活動</h2></div>
 <div class="row v" data-min="840" data-max="880">
-  <h3 class="show-head">世紀初戀・<em>楊麗花</em><small>歌仔戲特展</small></h3>
+  <h3 class="show-head"><span data-k="貳-02">世紀初戀・</span><em data-k="貳-03">楊麗花</em><small data-k="貳-04">歌仔戲特展</small></h3>
   <div class="fig mix">
-    <figure><img src="img/o_ylh.jpg" alt="楊麗花特展主視覺"><figcaption>▲<b>特展主視覺</b></figcaption></figure>
-    <figure><img src="img/s_088.jpg" alt="展場內的戲服與布景"><figcaption>▲<b>展場一隅</b>　戲服與布景</figcaption></figure>
-    <figure><img src="img/s_059.jpg" alt="展場內的囍字布景"><figcaption>▲<b>展場一隅</b>　囍字布景</figcaption></figure>
+    <figure><img src="img/o_ylh.jpg" alt="楊麗花特展主視覺" data-k="貳-05"><figcaption>▲<b data-k="貳-06">特展主視覺</b><span data-k="貳-07" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/s_088.jpg" alt="展場內的戲服與布景" data-k="貳-08"><figcaption>▲<b data-k="貳-09">展場一隅</b><span data-k="貳-10" data-pre="　">　戲服與布景</span></figcaption></figure>
+    <figure><img src="img/s_059.jpg" alt="展場內的囍字布景" data-k="貳-11"><figcaption>▲<b data-k="貳-12">展場一隅</b><span data-k="貳-13" data-pre="　">　囍字布景</span></figcaption></figure>
   </div>
-  <article class="item">
+  <article class="item" data-body="貳-14">
     <p>出身戲曲世家，自幼隨母親戲班奔走，四歲即登場跑龍套，七歲登台演出《安安趕雞》中的小主角安安，少年時以《雙槍陸文龍》嶄露頭角，後加入廣播劇團，再與台視簽約投入電視歌仔戲領域，並跨足電影、唱片，成為多元發展的明星藝人。她擅長飾演歌仔戲小生，女扮男裝扮相俊美、演技精湛，成為廣大觀眾群心中英俊男性的最佳投射，許多觀眾跟楊麗花都曾經有一段「世紀初戀」。</p>
   </article>
-  <article class="item tint">
+  <article class="item tint" data-body="貳-15">
     <p>本展覽以楊麗花及歌仔戲為主題，展出楊麗花珍貴影音、照片、演出戲服、電視道具及布景等，並結合ＡＩ技術，讓觀眾可以與楊麗花合照或共同演出，實現與她的「共演夢想」。</p>
-    <p class="info"><b>展出地點</b>　宜蘭傳藝園區展示館<br><b>展出時間</b>　二〇二五．十二．二十五至二〇二七．三．一</p>
+    <p class="info"><b>展出地點</b>　<span data-k="貳-16">宜蘭傳藝園區展示館</span><br><b>展出時間</b>　<span data-k="貳-17">二〇二五．十二．二十五至二〇二七．三．一</span></p>
   </article>
 </div>
 <div class="row v" data-min="700" data-max="720">
-  <h3 class="show-head">舉人之力<small>蘭陽首舉百年宅第常設展</small></h3>
-  <article class="item">
+  <h3 class="show-head"><span data-k="貳-18">舉人之力</span><small data-k="貳-19">蘭陽首舉百年宅第常設展</small></h3>
+  <article class="item" data-body="貳-20">
     <p>黃纘緒——宜蘭歷史上第一位舉人，他用一生寫下「成就他人」的故事。走進黃舉人宅，不只是踏入一座百年古厝，更是走入一段深植人心的生命軌跡。</p>
     <p>展覽從他寒門苦讀、金榜題名，到返鄉投身地方建設的歷程娓娓道來。黃纘緒經營水圳、倡議建廟、推廣北管文化，將個人功名化作照亮鄉里的光。</p>
   </article>
-  <article class="item tint">
+  <article class="item tint" data-body="貳-21">
     <p>展覽以《舉人之力》為主題，從正廳家具、書法工藝到科舉制度與北管戲曲，透過場景重現與互動體驗，帶領你穿越清代科舉的層層考驗，感受黃纘緒如何憑藉毅力與信念脫穎而出，並將知識與品格轉化為助人之力。</p>
     <p>今日的黃舉人宅，不僅是三合院，更是一座關於責任、善念與影響力的啟發基地。</p>
-    <p class="info"><b>展出地點</b>　黃舉人宅<br><b>展出時間</b>　即日起展出</p>
+    <p class="info"><b>展出地點</b>　<span data-k="貳-22">黃舉人宅</span><br><b>展出時間</b>　<span data-k="貳-23">即日起展出</span></p>
   </article>
   <div class="fig">
-    <figure><img src="img/o_jr2.jpg" alt="黃舉人宅正廳展間"><figcaption>▲<b>正廳</b></figcaption></figure>
-    <figure><img src="img/o_jr7.jpg" alt="黃舉人宅書房展間"><figcaption>▲<b>展間</b></figcaption></figure>
+    <figure><img src="img/o_jr2.jpg" alt="黃舉人宅正廳展間" data-k="貳-24"><figcaption>▲<b data-k="貳-25">正廳</b><span data-k="貳-26" data-pre="　"></span></figcaption></figure>
+    <figure><img src="img/o_jr7.jpg" alt="黃舉人宅書房展間" data-k="貳-27"><figcaption>▲<b data-k="貳-28">展間</b><span data-k="貳-29" data-pre="　"></span></figcaption></figure>
   </div>
 </div>
 
 <!-- 三、認識魯班街 -->
-<div class="band"><span class="no">參</span><h2>認識魯班街</h2></div>
+<div class="band"><span class="no">參</span><h2 data-k="參-01">認識魯班街</h2></div>
 <div class="row v" data-min="240">
-  <article class="item">
-    <h3>五大傳藝工藝<small>工藝之手</small></h3>
+  <article class="item" data-body="參-04">
+    <h3><span data-k="參-02">五大傳藝工藝</span><small data-k="參-03">工藝之手</small></h3>
     <p>以工藝祖師魯班為名的「魯班街」，右側五棟建築群以左手掌作為設計，象徵「工藝之手」。五棟建築群透過五大主題，勾勒出自然、人、生活的工藝品味，搭配通透的廣場及紅磚建築，得以駐足感受與工藝互動的趣味。</p>
   </article>
-  <article class="item tint">
-    <h3>遠東建築獎傑出獎<small>山與水的景觀</small></h3>
+  <article class="item tint" data-body="參-07">
+    <h3><span data-k="參-05">遠東建築獎傑出獎</span><small data-k="參-06">山與水的景觀</small></h3>
     <p>景觀部分以宜蘭寒溪的頁岩搭配水流，凸顯宜蘭山與水的地貌景觀。水池波光的映照，展現日式建築魚鱗板的層次和黑瓦的沉靜，因設計特色而榮獲《第五屆遠東建築獎－傑出獎》殊榮。</p>
   </article>
-  <article class="item">
-    <h3>時間的陀螺<small>地景藝術</small></h3>
+  <article class="item" data-body="參-10">
+    <h3><span data-k="參-08">時間的陀螺</span><small data-k="參-09">地景藝術</small></h3>
     <p>魯班街上的「時間的陀螺」是一件地景藝術。陀螺是童年回憶和成長負荷的堆砌，透過傳統卡榫的技藝，再現臺灣囝仔的共同回憶；乘坐陀螺其中，一圈一圈刻劃屬於自己故事的軌跡。</p>
   </article>
 </div>
 <div class="cards">
   <article class="card">
-    <div class="ct"><b>金</b><h4>金的鍛鍊<em>金工</em></h4></div>
-    <figure><img src="img/u_metal.jpg" alt="金行工藝"></figure>
-    <p>金工以敲、鋸、焊、鍛等技法處理金屬。金屬遇火軟化，經反覆加熱與敲打才能成形，火候與時機都得拿捏得恰到好處，急不得。</p>
+    <div class="ct"><b data-k="參-11">金</b><h4><span data-k="參-12">金的鍛鍊</span><em data-k="參-13">金工</em></h4></div>
+    <figure><img src="img/u_metal.jpg" alt="金行工藝" data-k="參-14"></figure>
+    <p data-k="參-15">金工以敲、鋸、焊、鍛等技法處理金屬。金屬遇火軟化，經反覆加熱與敲打才能成形，火候與時機都得拿捏得恰到好處，急不得。</p>
   </article>
   <article class="card">
-    <div class="ct"><b>木</b><h4>木的雕琢<em>木作</em></h4></div>
-    <figure><img src="img/u_wood.jpg" alt="木行工藝"></figure>
-    <p>木作從選材開始，順著木紋鋸、刨、磨，每塊木頭的脾氣都不同，師傅要先讀懂它，才做得出耐用的器物。</p>
+    <div class="ct"><b data-k="參-16">木</b><h4><span data-k="參-17">木的雕琢</span><em data-k="參-18">木作</em></h4></div>
+    <figure><img src="img/u_wood.jpg" alt="木行工藝" data-k="參-19"></figure>
+    <p data-k="參-20">木作從選材開始，順著木紋鋸、刨、磨，每塊木頭的脾氣都不同，師傅要先讀懂它，才做得出耐用的器物。</p>
   </article>
   <article class="card">
-    <div class="ct"><b>水</b><h4>水的渲染<em>藍染</em></h4></div>
-    <figure><img src="img/u_indigo.jpg" alt="水行工藝"></figure>
-    <p>藍染以藍草製成的染液浸染布料，布料出水後接觸空氣，才慢慢由黃綠轉為深淺不一的藍。綁、縫、夾等手法，讓每一塊布都有獨一無二的花紋。</p>
+    <div class="ct"><b data-k="參-21">水</b><h4><span data-k="參-22">水的渲染</span><em data-k="參-23">藍染</em></h4></div>
+    <figure><img src="img/u_indigo.jpg" alt="水行工藝" data-k="參-24"></figure>
+    <p data-k="參-25">藍染以藍草製成的染液浸染布料，布料出水後接觸空氣，才慢慢由黃綠轉為深淺不一的藍。綁、縫、夾等手法，讓每一塊布都有獨一無二的花紋。</p>
   </article>
   <article class="card">
-    <div class="ct"><b>火</b><h4>火的鎔鑄<em>琉璃</em></h4></div>
-    <figure><img src="img/u_glass.jpg" alt="火行工藝"></figure>
-    <p>琉璃是以高溫把玻璃原料燒熔，再趁熱塑形、冷卻而成。火候決定了色澤與透光，晶瑩剔透的作品，都是在爐火前一點一滴淬鍊出來的。</p>
+    <div class="ct"><b data-k="參-26">火</b><h4><span data-k="參-27">火的鎔鑄</span><em data-k="參-28">琉璃</em></h4></div>
+    <figure><img src="img/u_glass.jpg" alt="火行工藝" data-k="參-29"></figure>
+    <p data-k="參-30">琉璃是以高溫把玻璃原料燒熔，再趁熱塑形、冷卻而成。火候決定了色澤與透光，晶瑩剔透的作品，都是在爐火前一點一滴淬鍊出來的。</p>
   </article>
   <article class="card">
-    <div class="ct"><b>土</b><h4>土的揉塑<em>陶</em></h4></div>
-    <figure><img src="img/u_pottery.jpg" alt="土行工藝"></figure>
-    <p>陶藝從揉土開始，把土裡的空氣擠出，再於轆轤上拉坏成形，陰乾後入窯燒製。一團泥土，經過雙手與窯火，才成為能盛裝生活的器物。</p>
+    <div class="ct"><b data-k="參-31">土</b><h4><span data-k="參-32">土的揉塑</span><em data-k="參-33">陶</em></h4></div>
+    <figure><img src="img/u_pottery.jpg" alt="土行工藝" data-k="參-34"></figure>
+    <p data-k="參-35">陶藝從揉土開始，把土裡的空氣擠出，再於轆轤上拉坏成形，陰乾後入窯燒製。一團泥土，經過雙手與窯火，才成為能盛裝生活的器物。</p>
   </article>
 </div>
 
-<div class="band"><span class="no">肆</span><h2>傳藝小知識</h2></div>
+<div class="band"><span class="no">肆</span><h2 data-k="肆-01">傳藝小知識</h2></div>
 <div class="row v" data-min="780">
-  <p class="sub">本報特派員小黃　街頭採訪</p>
-  <article class="item">
-    <h3>戲班的衣箱<small>戲服</small></h3>
+  <p class="sub" data-k="肆-02">本報特派員小黃　街頭採訪</p>
+  <article class="item" data-body="肆-05">
+    <h3><span data-k="肆-03">戲班的衣箱</span><small data-k="肆-04">戲服</small></h3>
     <p>大戲開演前，戲班的衣箱早早打開。戲服從量身、打版、裁剪到車縫，全靠師傅一雙手與一把剪刀，每件衣裳上台前，背後都藏著看不見的工夫。</p>
   </article>
-  <article class="item tint">
-    <h3>供桌上的龜<small>節慶習俗</small></h3>
+  <article class="item tint" data-body="肆-08">
+    <h3><span data-k="肆-06">供桌上的龜</span><small data-k="肆-07">節慶習俗</small></h3>
     <p>黃舉人宅落成、文昌祠重修，雙喜臨門，供桌上自然少不了龜。紅龜粿、麵龜都做成龜的模樣，擺上供桌，象徵長壽。龜的模樣，常出現在臺灣的節慶裡。</p>
   </article>
-  <article class="item">
-    <h3>臺灣墨玉<small>玉石</small></h3>
+  <article class="item" data-body="肆-11">
+    <h3><span data-k="肆-09">臺灣墨玉</span><small data-k="肆-10">玉石</small></h3>
     <p>讀書人素來喜歡「玉」，舉人身邊也少不了一方好玉。臺灣墨玉通體烏黑、質地細密，是產自花蓮的玉石。匠師把它琢磨成各種造型，每一款都有寓意；如今的作品，設計者也愛從在地取材，為烏黑的玉配上屬於這片土地的顏色。</p>
   </article>
-  <article class="item tint">
-    <h3>小寒與大寒<small>節氣</small></h3>
+  <article class="item tint" data-body="肆-14">
+    <h3><span data-k="肆-12">小寒與大寒</span><small data-k="肆-13">節氣</small></h3>
     <p>小寒在國曆一月五日前後，大寒在一月二十日前後，黃府大戲開鑼的一月十五日，恰好落在兩個節氣之間。這段日子是一年裡最冷的時節，俗話說「小寒大寒，冷成冰團」。大寒是二十四節氣的最後一個，過了它，春天就不遠了。</p>
   </article>
-  <article class="item">
-    <h3>鑼鼓幾時開<small>時辰與刻</small></h3>
+  <article class="item" data-body="肆-17">
+    <h3><span data-k="肆-15">鑼鼓幾時開</span><small data-k="肆-16">時辰與刻</small></h3>
     <p>戲台上鑼鼓幾時開、幾時散，古人是這樣算的：西周以前用「百刻制」，一晝夜分一百刻，一刻約十四分二十四秒。因與十二時辰無法整除，歷代幾經更改，到清初才定為九十六刻，一刻十五分，每個時辰分上四刻、下四刻。</p>
     <p>夜裡則分「五更」，每更一個時辰，從戌時一更到寅時五更。</p>
   </article>
-  <article class="item tint">
-    <h3>工匠的祖師爺<small>魯班</small></h3>
+  <article class="item tint" data-body="肆-20">
+    <h3><span data-k="肆-18">工匠的祖師爺</span><small data-k="肆-19">魯班</small></h3>
     <p>重修完竣的文昌祠裡，也陪祀著工藝祖師魯班。他是春秋時代魯國的巧匠，相傳發明了許多木工工具，後世尊為「巧聖先師」，魯班街正是以他為名。</p>
   </article>
-  <article class="item">
-    <h3>魯班鎖<small>益智玩具</small></h3>
+  <article class="item" data-body="肆-23">
+    <h3><span data-k="肆-21">魯班鎖</span><small data-k="肆-22">益智玩具</small></h3>
     <p>私印被鎖進了五行鎖靈箱；說起難解的鎖，就不能不提魯班鎖。它相傳由春秋時期木匠魯班或三國諸葛亮所創，最常見的是六根木條組合的款式。拆開容易，要裝回原樣卻得耐住性子、動動腦筋。</p>
   </article>
 </div>
@@ -409,7 +411,42 @@ function fit(){
     row.classList.add('fitted');
   });
 }
-document.fonts.ready.then(imgsReady).then(fit);
+// ===== 試算表後台：開啟時讀 Google 試算表，把文字與照片換成表上的內容 =====
+// 讀不到（沒網路、沒開共用）就維持網頁內建的內容
+const SHEET_ID='1vT21lb5wXwz7MzZIJiUavwaiUUnq5cq7mziSWtBU1dw';
+const SHEET_TABS=['頭版','園區巡禮','展演活動','認識魯班街','傳藝小知識'];
+function parseCSV(t){const R=[];let row=[],f='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c=='"')q=true;else if(c==','){row.push(f);f=''}
+    else if(c=='\n'){row.push(f);R.push(row);row=[];f=''}else if(c!='\r')f+=c}
+  if(f||row.length){row.push(f);R.push(row)}return R}
+function imgURL(v){v=v.trim();if(!v)return'';
+  const d=v.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:.*&)?id=)([\w-]+)/);
+  if(d)return'https://drive.google.com/thumbnail?id='+d[1]+'&sz=w2000';
+  return /^https?:|\//.test(v)?v:'img/'+v}
+async function loadSheet(){
+  const get=t=>fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(t)}&_=${Date.now()}`)
+    .then(r=>r.ok?r.text():'').catch(()=>'');
+  const map={};
+  (await Promise.all(SHEET_TABS.map(get))).forEach(t=>parseCSV(t).forEach(r=>{if(/^[頭壹貳參肆]-\d+$/.test((r[0]||'').trim()))map[r[0].trim()]=r[2]??''}));
+  return map}
+function applySheet(map){
+  document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;if(!(k in map))return;const v=map[k].trim();
+    if(el.tagName=='IMG'){const u=imgURL(v);el.closest('figure').hidden=!u;if(u&&el.getAttribute('src')!==u)el.src=u;return}
+    el.textContent=v?(el.dataset.pre||'')+v:''});
+  document.querySelectorAll('[data-body]').forEach(el=>{const k=el.dataset.body;if(!(k in map))return;
+    const ps=map[k].split(/\n+/).map(s=>s.trim()).filter(Boolean);
+    el.querySelectorAll(':scope>p:not(.info)').forEach(p=>p.remove());
+    const before=el.querySelector(':scope>.info');
+    ps.forEach(s=>{const p=document.createElement('p');p.textContent=s;el.insertBefore(p,before)})});
+  // 整篇沒字就收起來
+  document.querySelectorAll('.item,.card').forEach(a=>a.hidden=!a.textContent.trim());
+}
+Promise.race([loadSheet(),new Promise(r=>setTimeout(()=>r({}),6000))])
+  .then(map=>{if(Object.keys(map).length)applySheet(map)})
+  .catch(()=>{})
+  .then(()=>document.fonts.ready).then(imgsReady).then(()=>{fit();document.documentElement.classList.remove('loading')});
 addEventListener('resize',()=>{clearTimeout(window._ft);window._ft=setTimeout(fit,150)});
 addEventListener('beforeprint',fit);
 </script>

@@ -431,9 +431,21 @@ async function loadSheet(){
   const map={};
   (await Promise.all(SHEET_TABS.map(get))).forEach(t=>parseCSV(t).forEach(r=>{if(/^[頭壹貳參肆]-\d+$/.test((r[0]||'').trim()))map[r[0].trim()]=r[2]??''}));
   return map}
-function applySheet(map){
+// 貼進儲存格的照片：由試算表裡的 Apps Script（黃府日報照片）回傳 {代號: 圖片網址}
+const IMG_API='https://script.google.com/macros/s/AKfycbznwCUbeJU8eiSzucCA_VmrcbpdewBnO72XR8g0ESsz-ZlDr2_TsnRf77p8g_O5sjWH/exec';
+function loadCellImages(){
+  return Promise.race([fetch(IMG_API).then(r=>r.ok?r.json():null).catch(()=>null),new Promise(r=>setTimeout(()=>r(null),25000))])}
+function applySheet(map,cellImgs){
   document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;if(!(k in map))return;const v=map[k].trim();
-    if(el.tagName=='IMG'){const u=imgURL(v);el.closest('figure').hidden=!u;if(u&&el.getAttribute('src')!==u)el.src=u;return}
+    if(el.tagName=='IMG'){
+      // 優先用格子裡貼的照片；沒有就看格子裡的檔名或連結；都沒有才拿掉照片
+      // （讀不到照片服務時，空白格維持原本的照片，避免誤刪）
+      const u=(cellImgs&&cellImgs[k])||imgURL(v);
+      if(!u){if(cellImgs)el.closest('figure').hidden=true;return}
+      el.closest('figure').hidden=false;
+      // 格子照片的網址要「不帶登入資訊」讀取，否則有登入 Google 的瀏覽器會載不出來
+      if(cellImgs&&cellImgs[k])el.crossOrigin='anonymous';else el.removeAttribute('crossorigin');
+      if(el.getAttribute('src')!==u)el.src=u;return}
     el.textContent=v?(el.dataset.pre||'')+v:''});
   document.querySelectorAll('[data-body]').forEach(el=>{const k=el.dataset.body;if(!(k in map))return;
     const ps=map[k].split(/\n+/).map(s=>s.trim()).filter(Boolean);
@@ -443,10 +455,15 @@ function applySheet(map){
   // 整篇沒字就收起來
   document.querySelectorAll('.item,.card').forEach(a=>a.hidden=!a.textContent.trim());
 }
+// 先套文字、顯示報紙；照片服務較慢（約 5 秒），回來後再把格子照片換上並重排
+let sheetMap={};
+const cellImgsP=loadCellImages();
 Promise.race([loadSheet(),new Promise(r=>setTimeout(()=>r({}),6000))])
-  .then(map=>{if(Object.keys(map).length)applySheet(map)})
+  .then(map=>{sheetMap=map;if(Object.keys(map).length)applySheet(map,null)})
   .catch(()=>{})
-  .then(()=>document.fonts.ready).then(imgsReady).then(()=>{fit();document.documentElement.classList.remove('loading')});
+  .then(()=>document.fonts.ready).then(imgsReady).then(()=>{fit();document.documentElement.classList.remove('loading')})
+  .then(()=>cellImgsP).then(ci=>{if(!ci||!Object.keys(sheetMap).length)return;applySheet(sheetMap,ci);return imgsReady().then(fit)})
+  .catch(()=>{});
 addEventListener('resize',()=>{clearTimeout(window._ft);window._ft=setTimeout(fit,150)});
 addEventListener('beforeprint',fit);
 </script>

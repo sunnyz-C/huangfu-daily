@@ -99,7 +99,7 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
 .fig figcaption{font-size:17px;line-height:1.4;color:var(--mute)}
 .fig figcaption b{color:var(--ink)}
 
-@media(max-width:700px){
+@media(max-width:1099px){
   body{font-size:17px}
   .v>*{writing-mode:horizontal-tb}
   .row{display:block;height:auto!important}
@@ -299,7 +299,7 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
 </div>
 
 <div class="band"><span class="no">肆</span><h2 data-k="肆-01">傳藝小知識</h2></div>
-<div class="row v" data-min="780" data-max="1100">
+<div class="row v" data-min="780" data-max="1400">
   <p class="sub" data-k="肆-02">本報特派員小黃　街頭採訪</p>
   <article class="item" data-body="肆-05">
     <h3><span data-k="肆-03">戲班的衣箱</span><small data-k="肆-04">戲服</small></h3>
@@ -356,7 +356,7 @@ function figWidth(fig,H){
 const used=row=>[...row.children].reduce((s,c)=>{const cs=getComputedStyle(c);return s+c.offsetWidth+parseFloat(cs.marginLeft)+parseFloat(cs.marginRight)},0);
 function setCols(f,c){f.dataset.cols=c;f.style.display=c>1?'grid':'';f.style.gridTemplateColumns=c>1?`repeat(${c},1fr)`:'';f.style.alignContent=c>1?'start':''}
 function fit(){
-  const narrow=matchMedia('(max-width:700px)').matches;
+  const narrow=matchMedia('(max-width:1099px)').matches;
   document.querySelectorAll('.row').forEach(row=>{
     row.classList.remove('fitted');
     const texts=[...row.querySelectorAll(':scope>.item,:scope>.lead')];
@@ -381,7 +381,11 @@ function fit(){
         if(need<=W){const score=Math.max(0,slack-absorb)*10+slack*.05+Math.abs(H-560)*.02;if(!best||score<best.score)best={score,H,combo}}
       }
     }
-    if(!best)best={H:+row.dataset.max||Math.max(760,(+row.dataset.min||0)+160),combo:combos[0]};
+    if(!best){// 排不下時：超過上限繼續加高，直到放得下
+      let H=+row.dataset.max||Math.max(760,(+row.dataset.min||0)+160);
+      figs.forEach((f,i)=>setCols(f,combos[0][i]));
+      for(;H<2400;H+=8){row.style.height=H+'px';figs.forEach(f=>f.style.width=figWidth(f,H)+'px');if(used(row)<=W)break}
+      best={H,combo:combos[0]}}
     figs.forEach((f,i)=>setCols(f,best.combo[i]));
     row.style.height=best.H+'px';
     figs.forEach(f=>f.style.width=figWidth(f,best.H)+'px');

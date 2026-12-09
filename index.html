@@ -52,7 +52,7 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
 /* 黃舉人令：榜文式 */
 .top-fig .notice{text-align:center;padding:20px 22px}
 .top-fig .notice h2{margin:0 0 14px;padding:0 0 12px;border-bottom:4px double var(--red);font-size:28px;letter-spacing:.12em;white-space:nowrap}
-.top-fig .notice p{text-indent:0;font-size:21px;line-height:2;letter-spacing:.06em;text-align:justify;text-align-last:center}
+.top-fig .notice p{text-indent:0;font-size:21px;line-height:2;letter-spacing:.06em;text-align:justify;text-align-last:left}
 
 /* 欄名 */
 .band{display:flex;flex-direction:row-reverse;align-items:center;gap:14px;margin:22px 0 0}
@@ -118,6 +118,7 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
 .fig.duo{flex-direction:row}.fig.duo figure{flex:1}
 .fig.mix{display:grid;grid-template-columns:1fr 1fr;align-items:start;align-content:start}.fig.mix figure:first-child{grid-column:1/-1}
 .fig figcaption{font-size:17px;line-height:1.4;color:var(--mute)}
+.fig.top-fig{width:440px}
 .fig figcaption b{color:var(--ink)}
 
 @media(max-width:1099px){
@@ -202,7 +203,7 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
   <article class="wiki side" data-body="壹-11">
     <h3><span data-k="壹-09">傳藝小百科</span><small data-k="壹-10">廟裡的守護神</small></h3>
     <figure class="wfig"><img src="img/o_hu.jpg" alt="魯班街守護神獸虎爺將軍" data-k="壹-59"><figcaption>▲<b data-k="壹-60">魯班街守護神獸</b><span data-k="壹-61" data-pre="　">　虎爺將軍</span></figcaption></figure>
-    <p>廟裡供桌底下，常有一尊不太起眼的神明。牠鎮守廟宇、保佑孩童，香客經過總不忘彎腰拜一拜。</p>
+    <p>廟裡供桌底下，常有一尊不太起眼的神明，牠鎮守廟宇。不過魯班街的這位虎爺將軍，可不在廟裡；想見牠，得換個方式找。</p>
   </article>
   <div class="fig">
     <figure><img src="img/o_wenchangjie.jpg" alt="文昌街街景" data-k="壹-12"><figcaption>▲<b data-k="壹-13">文昌街</b><span data-k="壹-14" data-pre="　"></span></figcaption></figure>
@@ -305,12 +306,12 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
   <article class="card">
     <div class="ct"><b data-k="參-11">金</b><h4><span data-k="參-12">金的鍛鍊</span><em data-k="參-13">金工</em></h4></div>
     <figure><img src="img/u_metal.jpg" alt="金行工藝" data-k="參-14"></figure>
-    <p data-k="參-15">金工以敲、鋸、焊、鍛等技法處理金屬。金屬遇火軟化，經反覆加熱與敲打才能成形，火候與時機都得拿捏得恰到好處，急不得。</p>
+    <p data-k="參-15">金工以敲、鋸、焊、鍛等技法處理金屬。金屬遇高溫軟化，經反覆加熱與敲打才能成形，火候與時機都得拿捏得恰到好處，裡外都得看透，急不得。想親手打一枚戒指，可得留足時間。</p>
   </article>
   <article class="card">
     <div class="ct"><b data-k="參-16">木</b><h4><span data-k="參-17">木的拼造</span><em data-k="參-18">木作</em></h4></div>
     <figure><img src="img/u_wood.jpg" alt="木行工藝" data-k="參-19"></figure>
-    <p data-k="參-20">木作從選材開始，順著木紋鋸、刨、磨，每塊木頭的脾氣都不同，師傅要先讀懂它，才做得出耐用的器物。</p>
+    <p data-k="參-20">木作從選材開始，順著木紋鋸、刨、磨，每塊木頭的脾氣都不同，師傅要先讀懂它，才做得出耐用的器物。好的木件，不用一根釘子也能牢固。</p>
   </article>
   <article class="card">
     <div class="ct"><b data-k="參-21">水</b><h4><span data-k="參-22">水的渲染</span><em data-k="參-23">藍染</em></h4></div>
@@ -334,15 +335,15 @@ body{margin:0;background:light-dark(#d4c9ac,#0f0d0a);color:var(--ink);font:19px/
   <p class="sub" data-k="肆-02">本報特派員小黃　街頭採訪</p>
   <article class="item" data-body="肆-05">
     <h3><span data-k="肆-03">戲班的衣箱</span><small data-k="肆-04">戲服</small></h3>
-    <p>大戲開演前，戲班的衣箱早早打開。戲服從量身、打版、裁剪到車縫，全靠師傅一雙手與一把剪刀，每件衣裳上台前，背後都藏著看不見的工夫。</p>
+    <p>大戲開演前，戲班的衣箱早早打開。戲服從量身、打版、裁剪到車縫，反覆修改，全靠師傅一雙手與一把剪刀，每件衣裳上台前，背後都藏著看不見的工夫。打版用的那塊布，可不是上台的好料子。</p>
   </article>
   <article class="item tint" data-body="肆-08">
     <h3><span data-k="肆-06">供桌上的龜</span><small data-k="肆-07">節慶習俗</small></h3>
-    <p>黃舉人宅落成、文昌祠重修，雙喜臨門，供桌上自然少不了龜。紅龜粿、麵龜都做成龜的模樣，擺上供桌，象徵長壽。龜的模樣，常出現在臺灣的節慶裡。</p>
+    <p>黃舉人宅落成、文昌祠重修，雙喜臨門，供桌上自然少不了龜。紅龜粿、麵龜都做成龜的模樣，擺上供桌，象徵長壽。龜的模樣，常出現在臺灣的節慶裡；宜蘭還有一種龜，專挑正月十五才拿出來分。</p>
   </article>
   <article class="item" data-body="肆-11">
     <h3><span data-k="肆-09">臺灣墨玉</span><small data-k="肆-10">玉石</small></h3>
-    <p>讀書人素來喜歡「玉」，舉人身邊也少不了一方好玉。臺灣墨玉通體烏黑、質地細密，是產自花蓮的玉石。匠師把它琢磨成各種造型，每一款都有寓意；如今的作品，設計者也愛從在地取材，為烏黑的玉配上屬於這片土地的顏色。</p>
+    <p>讀書人素來喜歡「玉」，舉人身邊也少不了一方好玉。臺灣墨玉色澤深沉、質地細密，是產自花蓮的玉石。設計時，還借了在地的一抹顏色。匠師把它琢磨成各種造型，每一款都有寓意；其中一款造型圓潤、形似銅錢，卻不是拿來花的。</p>
   </article>
   <article class="item tint" data-body="肆-14">
     <h3><span data-k="肆-12">小寒與大寒</span><small data-k="肆-13">節氣</small></h3>
